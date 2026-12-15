@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000000005",
+  "position": {
+    "x": 255,
+    "y": 390,
+    "z": 5,
+    "width": 1000,
+    "height": 310,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MatrixData"
+                    }
+                  },
+                  "Property": "Product"
+                }
+              },
+              "queryRef": "MatrixData.Product",
+              "nativeQueryRef": "Product"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MatrixData"
+                    }
+                  },
+                  "Property": "Partner"
+                }
+              },
+              "queryRef": "MatrixData.Partner",
+              "nativeQueryRef": "Partner"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "MatrixData"
+                        }
+                      },
+                      "Property": "Bills"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(MatrixData.Bills)",
+              "nativeQueryRef": "Bills"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pair occurrences | Drill down from product to partner'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

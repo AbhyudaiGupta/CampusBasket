@@ -1,0 +1,105 @@
+{
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Pairs",
+        "columns": [
+          {
+            "name": "FirstItem",
+            "dataType": "string",
+            "sourceColumn": "FirstItem",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SecondItem",
+            "dataType": "string",
+            "sourceColumn": "SecondItem",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Bills",
+            "dataType": "int64",
+            "sourceColumn": "Bills",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SupportPct",
+            "dataType": "double",
+            "sourceColumn": "SupportPct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ConfidencePct",
+            "dataType": "double",
+            "sourceColumn": "ConfidencePct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Lift",
+            "dataType": "double",
+            "sourceColumn": "Lift",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Pair",
+            "dataType": "string",
+            "sourceColumn": "Pair",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rank",
+            "dataType": "int64",
+            "sourceColumn": "Rank",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Pairs",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "#table(type table [FirstItem = text, SecondItem = text, Bills = Int64.Type, SupportPct = number, ConfidencePct = number, Lift = number, Pair = text, Rank = Int64.Type], {{\"Samosa\", \"Tea\", 35, 29.17, 68.63, 1.497, \"Samosa / Tea\", 1}, {\"Coffee\", \"Sandwich\", 16, 13.33, 51.61, 1.998, \"Coffee / Sandwich\", 2}, {\"Biscuits\", \"Tea\", 13, 10.83, 48.15, 1.051, \"Biscuits / Tea\", 3}, {\"Samosa\", \"Sandwich\", 10, 8.33, 19.61, 0.759, \"Samosa / Sandwich\", 4}, {\"Sandwich\", \"Tea\", 10, 8.33, 32.26, 0.704, \"Sandwich / Tea\", 5}, {\"Biscuits\", \"Samosa\", 9, 7.5, 33.33, 0.784, \"Biscuits / Samosa\", 6}, {\"Juice\", \"Samosa\", 9, 7.5, 33.33, 0.784, \"Juice / Samosa\", 7}, {\"Coffee\", \"Juice\", 8, 6.67, 25.81, 1.147, \"Coffee / Juice\", 8}, {\"Juice\", \"Tea\", 8, 6.67, 29.63, 0.646, \"Juice / Tea\", 9}, {\"Tea\", \"Water\", 7, 5.83, 12.73, 0.804, \"Tea / Water\", 10}, {\"Biscuits\", \"Water\", 6, 5.0, 22.22, 1.404, \"Biscuits / Water\", 11}, {\"Chips\", \"Coffee\", 6, 5.0, 27.27, 1.056, \"Chips / Coffee\", 12}, {\"Chips\", \"Noodles\", 6, 5.0, 27.27, 1.558, \"Chips / Noodles\", 13}, {\"Chips\", \"Tea\", 6, 5.0, 27.27, 0.595, \"Chips / Tea\", 14}, {\"Noodles\", \"Sandwich\", 6, 5.0, 28.57, 1.106, \"Noodles / Sandwich\", 15}, {\"Biscuits\", \"Chips\", 5, 4.17, 18.52, 1.01, \"Biscuits / Chips\", 16}, {\"Biscuits\", \"Coffee\", 5, 4.17, 18.52, 0.717, \"Biscuits / Coffee\", 17}, {\"Coffee\", \"Noodles\", 5, 4.17, 16.13, 0.922, \"Coffee / Noodles\", 18}, {\"Juice\", \"Sandwich\", 5, 4.17, 18.52, 0.717, \"Juice / Sandwich\", 19}, {\"Noodles\", \"Samosa\", 5, 4.17, 23.81, 0.56, \"Noodles / Samosa\", 20}, {\"Chips\", \"Samosa\", 4, 3.33, 18.18, 0.428, \"Chips / Samosa\", 21}, {\"Chips\", \"Sandwich\", 4, 3.33, 18.18, 0.704, \"Chips / Sandwich\", 22}, {\"Juice\", \"Noodles\", 4, 3.33, 14.81, 0.847, \"Juice / Noodles\", 23}, {\"Juice\", \"Water\", 4, 3.33, 14.81, 0.936, \"Juice / Water\", 24}, {\"Noodles\", \"Tea\", 4, 3.33, 19.05, 0.416, \"Noodles / Tea\", 25}, {\"Samosa\", \"Water\", 4, 3.33, 7.84, 0.495, \"Samosa / Water\", 26}, {\"Biscuits\", \"Juice\", 3, 2.5, 11.11, 0.494, \"Biscuits / Juice\", 27}, {\"Biscuits\", \"Sandwich\", 3, 2.5, 11.11, 0.43, \"Biscuits / Sandwich\", 28}, {\"Chips\", \"Juice\", 3, 2.5, 13.64, 0.606, \"Chips / Juice\", 29}, {\"Coffee\", \"Tea\", 3, 2.5, 9.68, 0.211, \"Coffee / Tea\", 30}, {\"Coffee\", \"Water\", 3, 2.5, 9.68, 0.611, \"Coffee / Water\", 31}, {\"Sandwich\", \"Water\", 3, 2.5, 9.68, 0.611, \"Sandwich / Water\", 32}, {\"Chips\", \"Water\", 2, 1.67, 9.09, 0.574, \"Chips / Water\", 33}, {\"Coffee\", \"Samosa\", 2, 1.67, 6.45, 0.152, \"Coffee / Samosa\", 34}, {\"Biscuits\", \"Fruit\", 1, 0.83, 3.7, 4.444, \"Biscuits / Fruit\", 35}, {\"Biscuits\", \"Noodles\", 1, 0.83, 3.7, 0.212, \"Biscuits / Noodles\", 36}, {\"Chips\", \"Fruit\", 1, 0.83, 4.55, 5.455, \"Chips / Fruit\", 37}, {\"Fruit\", \"Samosa\", 1, 0.83, 100.0, 2.353, \"Fruit / Samosa\", 38}, {\"Noodles\", \"Water\", 1, 0.83, 4.76, 0.301, \"Noodles / Water\", 39}})"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MatrixData",
+        "columns": [
+          {
+            "name": "Product",
+            "dataType": "string",
+            "sourceColumn": "Product",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Partner",
+            "dataType": "string",
+            "sourceColumn": "Partner",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Bills",
+            "dataType": "int64",
+            "sourceColumn": "Bills",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "MatrixData",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "#table(type table [Product = text, Partner = text, Bills = Int64.Type], {{\"Samosa\", \"Tea\", 35}, {\"Coffee\", \"Sandwich\", 16}, {\"Biscuits\", \"Tea\", 13}, {\"Samosa\", \"Sandwich\", 10}, {\"Sandwich\", \"Tea\", 10}, {\"Biscuits\", \"Samosa\", 9}, {\"Juice\", \"Samosa\", 9}, {\"Coffee\", \"Juice\", 8}, {\"Juice\", \"Tea\", 8}, {\"Tea\", \"Water\", 7}, {\"Biscuits\", \"Water\", 6}, {\"Chips\", \"Coffee\", 6}, {\"Chips\", \"Noodles\", 6}, {\"Chips\", \"Tea\", 6}, {\"Noodles\", \"Sandwich\", 6}, {\"Biscuits\", \"Chips\", 5}, {\"Biscuits\", \"Coffee\", 5}, {\"Coffee\", \"Noodles\", 5}, {\"Juice\", \"Sandwich\", 5}, {\"Noodles\", \"Samosa\", 5}, {\"Chips\", \"Samosa\", 4}, {\"Chips\", \"Sandwich\", 4}, {\"Juice\", \"Noodles\", 4}, {\"Juice\", \"Water\", 4}, {\"Noodles\", \"Tea\", 4}, {\"Samosa\", \"Water\", 4}, {\"Biscuits\", \"Juice\", 3}, {\"Biscuits\", \"Sandwich\", 3}, {\"Chips\", \"Juice\", 3}, {\"Coffee\", \"Tea\", 3}, {\"Coffee\", \"Water\", 3}, {\"Sandwich\", \"Water\", 3}, {\"Chips\", \"Water\", 2}, {\"Coffee\", \"Samosa\", 2}, {\"Biscuits\", \"Fruit\", 1}, {\"Biscuits\", \"Noodles\", 1}, {\"Chips\", \"Fruit\", 1}, {\"Fruit\", \"Samosa\", 1}, {\"Noodles\", \"Water\", 1}, {\"Tea\", \"Samosa\", 35}, {\"Sandwich\", \"Coffee\", 16}, {\"Tea\", \"Biscuits\", 13}, {\"Sandwich\", \"Samosa\", 10}, {\"Tea\", \"Sandwich\", 10}, {\"Samosa\", \"Biscuits\", 9}, {\"Samosa\", \"Juice\", 9}, {\"Juice\", \"Coffee\", 8}, {\"Tea\", \"Juice\", 8}, {\"Water\", \"Tea\", 7}, {\"Water\", \"Biscuits\", 6}, {\"Coffee\", \"Chips\", 6}, {\"Noodles\", \"Chips\", 6}, {\"Tea\", \"Chips\", 6}, {\"Sandwich\", \"Noodles\", 6}, {\"Chips\", \"Biscuits\", 5}, {\"Coffee\", \"Biscuits\", 5}, {\"Noodles\", \"Coffee\", 5}, {\"Sandwich\", \"Juice\", 5}, {\"Samosa\", \"Noodles\", 5}, {\"Samosa\", \"Chips\", 4}, {\"Sandwich\", \"Chips\", 4}, {\"Noodles\", \"Juice\", 4}, {\"Water\", \"Juice\", 4}, {\"Tea\", \"Noodles\", 4}, {\"Water\", \"Samosa\", 4}, {\"Juice\", \"Biscuits\", 3}, {\"Sandwich\", \"Biscuits\", 3}, {\"Juice\", \"Chips\", 3}, {\"Tea\", \"Coffee\", 3}, {\"Water\", \"Coffee\", 3}, {\"Water\", \"Sandwich\", 3}, {\"Water\", \"Chips\", 2}, {\"Samosa\", \"Coffee\", 2}, {\"Fruit\", \"Biscuits\", 1}, {\"Noodles\", \"Biscuits\", 1}, {\"Fruit\", \"Chips\", 1}, {\"Samosa\", \"Fruit\", 1}, {\"Water\", \"Noodles\", 1}})"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

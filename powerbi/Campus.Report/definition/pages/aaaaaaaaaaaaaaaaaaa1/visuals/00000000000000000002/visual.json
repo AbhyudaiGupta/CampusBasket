@@ -1,0 +1,160 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000000002",
+  "position": {
+    "x": 275,
+    "y": 15,
+    "z": 2,
+    "width": 985,
+    "height": 680,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pairs"
+                    }
+                  },
+                  "Property": "Rank"
+                }
+              },
+              "queryRef": "Pairs.Rank",
+              "nativeQueryRef": "Rank"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pairs"
+                    }
+                  },
+                  "Property": "FirstItem"
+                }
+              },
+              "queryRef": "Pairs.FirstItem",
+              "nativeQueryRef": "FirstItem"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pairs"
+                    }
+                  },
+                  "Property": "SecondItem"
+                }
+              },
+              "queryRef": "Pairs.SecondItem",
+              "nativeQueryRef": "SecondItem"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pairs"
+                    }
+                  },
+                  "Property": "Bills"
+                }
+              },
+              "queryRef": "Pairs.Bills",
+              "nativeQueryRef": "Bills"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pairs"
+                    }
+                  },
+                  "Property": "SupportPct"
+                }
+              },
+              "queryRef": "Pairs.SupportPct",
+              "nativeQueryRef": "SupportPct"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pairs"
+                    }
+                  },
+                  "Property": "ConfidencePct"
+                }
+              },
+              "queryRef": "Pairs.ConfidencePct",
+              "nativeQueryRef": "ConfidencePct"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pairs"
+                    }
+                  },
+                  "Property": "Lift"
+                }
+              },
+              "queryRef": "Pairs.Lift",
+              "nativeQueryRef": "Lift"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Pairs"
+                  }
+                },
+                "Property": "Rank"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Campus Basket | Pair rankings by bill count'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
